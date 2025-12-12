@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+body{
+    background-color: beige;
+    font-family: Arial, sans-serif;
+}
+
+/* Logo Section */
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 1rem;
+    background-color: rgb(212, 234, 243);
+}
+
+img{
+    height: 90px;
+    width: 90px;
+    max-width: 100%;
+}
+
+h1{
+    color: rgb(242, 103, 52);
+    text-decoration: underline;
+    font-size: clamp(1.5rem, 4vw, 3rem);
+}
+
+/* Game Images Section */
+.images{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+    padding: 0 1rem;
+}
+
+.image{
+    border: 5px solid chocolate;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    width: 120px;
+    height: 120px;
+}
+
+.image:hover{
+    border-color: black;
+    cursor: pointer;
+}
+
+/* Scoreboard */
+.score-board{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 3rem;
+    font-weight: bolder;
+}
+
+#user, #comp{
+    font-size: clamp(2rem, 6vw, 3rem);
+}
+
+/* Message Box */
+.display{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#msg{
+    background-color: brown;
+    color: blanchedalmond;
+    padding: 1rem;
+    width: clamp(200px, 50vw, 320px);
+    font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+    margin-top: 3rem;
+    border-radius: 10px;
+}
+
+/* -----------------------
+   RESPONSIVE MEDIA QUERIES
+   ----------------------- */
+
+/* For very small screens (mobile) */
+@media (max-width: 480px) {
+
+    .images {
+        gap: 1.5rem;
+    }
+
+    .image {
+        width: 90px;
+        height: 90px;
+    }
+
+    .logo img{
+        height: 70px;
+        width: 70px;
+    }
+
+    #msg{
+        width: 90%;
+    }
+}
+
+/* For tablets */
+@media (max-width: 768px) {
+    .score-board{
+        gap: 2rem;
+    }
+}
